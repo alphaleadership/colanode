@@ -36,9 +36,9 @@
     "eslint-plugin-react": "^7.37.5",
     "prettier": "^3.5.3",
     "ts-node": "^10.9.2",
-    "turbo": "^2.5.4",
+    "turbo": "^2.10.13",
     "typescript": "^5.8.3",
-    "vitest": "^3.2.3"
+    "vitest": "^5.0.1"
   },
   "dependencies": {
     "debug": "^4.4.1",
