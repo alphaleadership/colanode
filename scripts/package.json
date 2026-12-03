@@ -10,7 +10,7 @@
     "seed": "tsx src/seed/index.ts"
   },
   "devDependencies": {
-    "@faker-js/faker": "^9.8.0",
+    "@faker-js/faker": "^10.5.0",
     "@types/adm-zip": "^0.5.7",
     "@types/better-sqlite3": "^7.6.12",
     "@types/svg-sprite": "^0.0.39",
@@ -19,7 +19,7 @@
   "dependencies": {
     "@colanode/core": "*",
     "@colanode/crdt": "*",
-    "adm-zip": "^0.5.16",
+    "adm-zip": "^0.6.1",
     "better-sqlite3": "^11.8.1",
     "ky": "^1.8.1",
     "svg-sprite": "^2.0.4"
